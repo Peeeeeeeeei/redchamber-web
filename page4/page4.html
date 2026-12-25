@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第四展廳：盛衰軌跡 - 紅樓夢大觀園數位特展</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../css/CSS_page4.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: {
+              750: '#33312e',
+              850: '#23211f',
+              905: '#151312',
+            },
+            amber: {
+              250: '#fcd34d',
+              505: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone-950 text-stone-100 min-h-screen flex flex-col font-sans selection:bg-amber-900/40 selection:text-amber-200 overflow-x-hidden">
+
+  <header class="sticky top-0 z-40 w-full bg-stone-900/90 text-stone-100 border-b border-amber-900/40 backdrop-blur-md px-6 py-3 shadow-lg">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3 select-none hover:opacity-90 transition-opacity">
+        <div class="h-10 w-10 rounded-full border-2 border-amber-600 flex items-center justify-center bg-stone-850 shadow-inner">
+          <span class="text-xl font-bold text-amber-500 font-serif tracking-widest pl-0.5">紅</span>
+        </div>
+        <div>
+          <h1 id="brand-title" class="text-xl font-serif font-semibold tracking-wider text-amber-100 flex items-center gap-2">
+            紅樓夢大觀園 <span class="text-xs bg-amber-900/60 border border-amber-700/50 text-amber-400 px-2 py-0.5 rounded-full font-sans">數位展覽</span>
+          </h1>
+          <p class="text-[10px] text-stone-400 font-sans tracking-widest mt-0.5 uppercase">
+            Grand View Garden Digital Curated Exhibition
+          </p>
+        </div>
+      </a>
+
+      <nav class="flex space-x-1 md:space-x-2 bg-stone-950/80 p-1.5 rounded-xl border border-stone-800">
+        <a href="../index.html" id="nav-index" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="home" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">展覽導覽</span>
+        </a>
+
+        <a href="../page1/page1.html" id="nav-page1" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="book-open" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">群芳圖鑑</span>
+        </a>
+
+        <a href="../page2/page2.html" id="nav-page2" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="palette" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">古典色譜</span>
+        </a>
+
+        <a href="../page3/page3.html" id="nav-page3" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="utensils" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">舌尖紅樓</span>
+        </a>
+
+        <a href="../page4/page4.html" id="nav-page4" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 relative bg-amber-900/40 text-amber-400 border border-amber-800/60 shadow-inner">
+          <i data-lucide="trending-down" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">盛衰軌跡</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl mx-auto px-4 py-8 relative w-full mb-12">
+    <div class="absolute top-12 left-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-12 right-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+
+    <div class="text-center mb-8">
+      <span class="text-xs font-semibold uppercase tracking-widest text-amber-505 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
+        EXHIBITION HALL 4 ‧ 榮枯卷
+      </span>
+      <h2 class="text-3xl md:text-4xl font-serif font-semibold text-stone-100 mt-3 tracking-wider">
+        盛衰軌跡 ‧ 賈府百年榮枯
+      </h2>
+      <p class="text-stone-300 text-sm mt-2 max-w-xl mx-auto font-sans leading-relaxed">
+        「忽喇喇大廈將傾，昏慘慘黃昏燈將盡。」大觀園的繁華轉眼即空，在省親、詩會與抄檢、萬境白茫茫間譜寫興衰榮枯。
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch animate-fade-in w-full">
+      
+      <div class="lg:col-span-5 bg-stone-900/50 p-6 rounded-2xl border border-stone-800 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xs font-serif text-stone-400 uppercase tracking-widest mb-4 flex items-center gap-2">
+            <i data-lucide="activity" class="h-4 w-4 text-amber-500"></i>
+            家族氣運曲線（Prosperity Graph）
+          </h3>
+
+          <div class="relative w-full h-[220px] bg-stone-950/60 rounded-xl border border-stone-900 px-4 py-6 flex flex-col justify-between overflow-hidden shadow-inner">
+           
+            <svg class="absolute inset-0 h-full w-full pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="0" y1="20" x2="100%" y2="20" stroke="#292524" stroke-width="1" stroke-dasharray="4 4" />
+              <line x1="0" y1="110" x2="100%" y2="110" stroke="#292524" stroke-width="1" stroke-dasharray="4 4" />
+              <line x1="0" y1="200" x2="100%" y2="200" stroke="#292524" stroke-width="1" stroke-dasharray="4 4" />
+   
+              <path d="M 50 25 C 130 25, 170 50, 210 50 C 260 50, 270 110, 310 115 C 340 120, 370 200, 420 200" fill="none" stroke="url(#line-grad-static)" stroke-width="3.5" />
+              <defs>
+                <linearGradient id="line-grad-static" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ef4444" />
+                  <stop offset="50%" stop-color="#f59e0b" />
+                  <stop offset="100%" stop-color="#78716c" />
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <div id="prosperity-nodes-box" class="absolute inset-0 flex justify-between items-stretch px-12 z-10 pointer-events-none">
+            </div>
+          </div>
+
+          <div id="prosperity-tabs-indicator" class="grid grid-cols-4 gap-1.5 mt-8">
+          </div>
+        </div>
+
+        <div class="mt-6 p-4 bg-stone-950/40 rounded-xl border border-stone-850 text-xs text-stone-400 leading-relaxed font-sans">
+          <div class="font-serif font-semibold text-amber-500 mb-1 flex items-center gap-1">
+            <i data-lucide="calendar" class="h-3.5 w-3.5"></i>
+            【 哲學自省：色空觀 】
+          </div>
+          大觀園省親是烈火烹油的富貴繁華，抄檢是禍起蕭牆的自滅印證，出家落雪是最終的看破回宿。這個大觀園作為淨土，終究無法擺脫外部宗法與政治傾軋，終歸白茫茫大地真乾淨。
+        </div>
+      </div>
+
+      <div id="timeline-detail-card" class="lg:col-span-7 bg-stone-900/40 border border-stone-800 rounded-2xl p-6 md:p-8 backdrop-blur-md flex flex-col justify-between">
+        <div id="timeline-event-content" class="space-y-5">
+        </div>
+
+        <div class="flex justify-between items-center border-t border-stone-850 mt-8 pt-4">
+          <button onclick="navigateTimeline(-1)" id="btn-timeline-prev" class="text-xs font-serif px-3 py-2 rounded-lg border border-stone-800 text-stone-300 hover:bg-stone-850 transition-all cursor-pointer">
+            ← 上一階段
+          </button>
+          <span id="timeline-pagination-text" class="text-xs text-stone-500 font-sans">展程 1 / 4</span>
+          <button onclick="navigateTimeline(1)" id="btn-timeline-next" class="text-xs font-serif px-3 py-2 rounded-lg border border-stone-800 text-stone-300 hover:bg-stone-850 transition-all cursor-pointer">
+            下一階段 →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-16 border-t border-stone-800/80 pt-12">
+      <div class="text-center mb-8">
+        <span class="text-xs font-semibold uppercase tracking-widest text-amber-505 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full inline-flex items-center gap-1.5 w-fit mx-auto">
+          <i data-lucide="bar-chart-3" class="h-3 w-3"></i>
+          QUANTITATIVE MODEL ‧ 數據紅學探勘
+        </span>
+        <h3 class="text-2xl font-serif text-amber-250 mt-3 tracking-wider">
+          量化數據下的家族盛衰軌跡
+        </h3>
+        <p class="text-stone-400 text-xs mt-1.5 max-w-xl mx-auto font-sans">
+          依據小說前八十回文本中「奢華與衰亡詞頻提及率」、「寧榮兩府權力財政更迭」及「查抄物品清單」等特有維度，量化展示出賈府那條無可挽回的一落千丈盛衰線。
+        </p>
+      </div>
+
+      <div class="bg-stone-900/40 border border-stone-800 rounded-2xl p-4 md:p-6 shadow-xl space-y-4">
+        <div class="w-full bg-stone-950 border border-stone-850 rounded-xl overflow-hidden p-3 min-h-[450px]">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29150359"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29150359/thumbnail"  alt="chart visualization" /></noscript></div>
+        </div>
+
+        <div class="text-xs text-stone-400 leading-relaxed font-sans mt-4 bg-stone-950/40 p-4 rounded-xl border border-stone-850/80">
+          <span class="font-semibold text-amber-500 block mb-1">【 盛衰軌跡深度釋讀 】</span>
+          - <strong>繁華巔峰（第十八回 省親）</strong>：賈元春封妃、恩准省親，使得榮國府建造出極盡妍麗之大觀園，象徵家族奢華與朝廷地位之至高點。<br />
+          - <strong>內部瓦解（第七十四回 抄檢）</strong>：深夜發起抄檢大觀園行動，從內部動搖著這個美好的青春淨土。「百足之蟲，死而不僵，必須先自家人自殺自滅起來，才能隳敗呢。」<br />
+          - <strong>終結回歸（第八十回後 抄家與落雪）</strong>：命運流離，抄家沒產，黛玉夭亡。寶玉最終看破紅塵，在漫天大雪中出家，完成了「白茫茫大地真乾淨」的宏偉宇宙哲思。
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-stone-950 border-t border-stone-900 py-6 text-center text-stone-500 text-xs mt-auto">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-serif text-[13px] tracking-wide text-stone-400">
+        「落了片白茫茫大地真乾淨」 ‧ 賈府由盛轉衰、繁華消散、萬事成空
+      </p>
+      <div class="flex items-center gap-1 text-[11px] text-stone-600">
+        <i data-lucide="help-circle" class="h-3.5 w-3.5"></i>
+        <span>本展內容取材自曹雪芹原著《紅樓夢》前八十回學術特展</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../javascript/main.js"></script>
+</body>
+</html>

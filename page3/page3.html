@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第三展廳：舌尖紅樓 - 紅樓夢大觀園數位特展</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../css/CSS_page3.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: {
+              750: '#33312e',
+              850: '#23211f',
+              905: '#151312',
+            },
+            amber: {
+              250: '#fcd34d',
+              505: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone-950 text-stone-100 min-h-screen flex flex-col font-sans selection:bg-amber-900/40 selection:text-amber-200 overflow-x-hidden">
+
+  <header class="sticky top-0 z-40 w-full bg-stone-900/90 text-stone-100 border-b border-amber-900/40 backdrop-blur-md px-6 py-3 shadow-lg">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3 select-none hover:opacity-90 transition-opacity">
+        <div class="h-10 w-10 rounded-full border-2 border-amber-600 flex items-center justify-center bg-stone-850 shadow-inner">
+          <span class="text-xl font-bold text-amber-500 font-serif tracking-widest pl-0.5">紅</span>
+        </div>
+        <div>
+          <h1 id="brand-title" class="text-xl font-serif font-semibold tracking-wider text-amber-100 flex items-center gap-2">
+            紅樓夢大觀園 <span class="text-xs bg-amber-900/60 border border-amber-700/50 text-amber-400 px-2 py-0.5 rounded-full font-sans">數位展覽</span>
+          </h1>
+          <p class="text-[10px] text-stone-400 font-sans tracking-widest mt-0.5 uppercase">
+            Grand View Garden Digital Curated Exhibition
+          </p>
+        </div>
+      </a>
+
+      <nav class="flex space-x-1 md:space-x-2 bg-stone-950/80 p-1.5 rounded-xl border border-stone-800">
+        <a href="../index.html" id="nav-index" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="home" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">展覽導覽</span>
+        </a>
+
+        <a href="../page1/page1.html" id="nav-page1" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="book-open" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">群芳圖鑑</span>
+        </a>
+
+        <a href="../page2/page2.html" id="nav-page2" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="palette" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">古典色譜</span>
+        </a>
+
+        <a href="page3.html" id="nav-page3" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 relative bg-amber-900/40 text-amber-400 border border-amber-800/60 shadow-inner">
+          <i data-lucide="utensils" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">舌尖紅樓</span>
+        </a>
+
+        <a href="../page4/page4.html" id="nav-page4" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="trending-down" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">盛衰軌跡</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl mx-auto px-4 py-8 relative w-full mb-12">
+    <div class="absolute top-12 left-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-12 right-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+
+    <div class="text-center mb-4">
+      <span class="text-xs font-semibold uppercase tracking-widest text-amber-500 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
+        EXHIBITION HALL 3 ‧ 飲食卷
+      </span>
+      <h2 class="text-3xl md:text-4xl font-serif font-semibold text-stone-100 mt-3 tracking-wider">
+        舌尖上的大觀園 ‧ 紅樓美食品物
+      </h2>
+      <p class="text-stone-300 text-sm mt-2 max-w-xl mx-auto font-sans leading-relaxed">
+        《紅樓夢》中描寫的食品高達一百多種，從家常養生到極盡奢靡的宴客御饌，都印證了各階層人物與主僕間的身世象徵。
+      </p>
+    </div>
+
+    <div class="flex justify-center mb-8">
+      <div class="inline-flex bg-stone-900 border border-stone-800 p-1 rounded-xl shadow">
+        <button onclick="switchDietView('table')" id="diet-tab-table" class="flex items-center gap-2 px-4 py-2 rounded-lg text-xs md:text-sm font-serif transition-all cursor-pointer bg-amber-900/40 text-amber-400 font-semibold border border-amber-800/40 shadow-inner">
+          <i data-lucide="utensils" class="h-4 w-4"></i>
+          賈府私房雅宴
+        </button>
+        <button onclick="switchDietView('network')" id="diet-tab-network" class="flex items-center gap-2 px-4 py-2 rounded-lg text-xs md:text-sm font-serif transition-colors cursor-pointer text-stone-400 hover:text-stone-200 border border-transparent">
+          <i data-lucide="database" class="h-4 w-4"></i>
+          主僕階級與飲食網絡圖
+        </button>
+      </div>
+    </div>
+
+    <div id="diet-view-table-section" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch animate-fade-in transition-all">
+      <div class="lg:col-span-6 bg-stone-900/50 p-6 rounded-2xl border border-stone-800 flex flex-col justify-between">
+        <div>
+          <h3 class="text-xs font-serif text-stone-400 uppercase tracking-widest mb-4 flex items-center gap-2">
+            <i data-lucide="utensils" class="h-4 w-4 text-amber-500"></i>
+            點選盤盞 ‧ 享用大觀園極致佳餚
+          </h3>
+
+          <div class="bg-stone-950/60 aspect-square max-w-[420px] mx-auto rounded-full border border-amber-900/40 relative p-8 flex items-center justify-center shadow-xl shadow-stone-950/80">
+            <div class="absolute inset-8 border border-dashed border-amber-900/20 rounded-full flex items-center justify-center">
+              <span class="text-2xl font-serif text-stone-850 select-none pointer-events-none opacity-20">大觀園雅宴</span>
+            </div>
+
+            <div id="food-plate-outer-loop" class="absolute inset-0">
+              </div>
+
+            <div class="h-14 w-14 rounded-full border border-amber-700/35 bg-stone-950/80 flex items-center justify-center shadow-inner relative z-0 pointer-events-none">
+              <i data-lucide="flame" class="h-5 w-5 text-amber-500/50 animate-pulse"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 p-4 bg-stone-950/40 rounded-xl border border-stone-850 text-xs text-stone-400 leading-relaxed font-sans">
+          <div class="font-serif font-semibold text-amber-500 mb-1">【 大觀園飲食解密 】</div>
+          清代王府與賈府均設有「大廚房」（負責長輩及大宴）與「小廚房」（如怡紅院、瀟湘館為病弱主子安設的小院灶），精細至極。點選周邊盤盞即可閱覽背景故事，品鑑精細工藝。
+        </div>
+      </div>
+
+      <div id="food-detail-card" class="lg:col-span-6 bg-stone-900/40 border border-stone-800 rounded-2xl p-6 md:p-8 backdrop-blur-md flex flex-col justify-between">
+        <div class="space-y-6">
+          <div class="flex border-b border-stone-800 pb-4 justify-between items-start gap-4">
+            <div>
+              <h2 id="food-name" class="text-2xl font-serif text-amber-200 tracking-wider">茄鯗</h2>
+              <p id="food-atmosphere" class="text-xs text-stone-400 font-sans tracking-widest mt-1">Qié Xiǎng ‧ 榮府奢華</p>
+            </div>
+            <div class="flex flex-col items-end flex-shrink-0">
+              <span class="text-[10px] text-stone-500 mb-1 uppercase font-semibold font-mono">精細指數</span>
+              <div id="food-stars-container" class="flex gap-1">
+                </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs">
+            <span class="text-stone-500 font-serif">席間關聯人物:</span>
+            <span id="food-character-badge" class="bg-stone-950/70 border border-stone-800 text-amber-400 px-3 py-1 rounded-full font-serif font-medium">王熙鳳、劉姥姥</span>
+          </div>
+
+          <div class="p-4 bg-amber-950/5 border border-amber-900/10 rounded-xl relative">
+            <div class="text-[10px] text-amber-600 font-semibold mb-2 uppercase tracking-wider font-sans">古典原著精彩片段</div>
+            <p id="food-quote" class="text-sm text-stone-300 font-serif italic leading-relaxed"></p>
+          </div>
+
+          <div>
+            <h4 class="text-xs uppercase tracking-widest text-stone-500 font-serif font-bold mb-2">【 佳餚背景解剖 】</h4>
+            <p id="food-description" class="text-stone-300 text-sm leading-relaxed font-sans"></p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-4 bg-stone-950/40 rounded-xl border border-stone-850">
+              <span class="text-[11px] font-semibold text-stone-400 font-serif block mb-2 border-b border-stone-850 pb-1">【 配料原料 】</span>
+              <div id="food-ingredients-container" class="flex flex-wrap gap-1.5"></div>
+            </div>
+            <div class="p-4 bg-stone-950/40 rounded-xl border border-stone-850">
+              <span class="text-[11px] font-semibold text-stone-400 font-serif block mb-2 border-b border-stone-850 pb-1">【 創意秘籍工藝 】</span>
+              <p id="food-recipe" class="text-xs text-stone-300 leading-relaxed font-sans"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="diet-view-network-section" class="hidden tab-subpanel transition-all duration-300">
+      <div class="bg-stone-900/50 p-6 rounded-2xl border border-stone-800 space-y-4 shadow-xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-stone-800 pb-4">
+          <div>
+            <h3 class="text-lg font-serif text-amber-200">大觀園主僕階級與飲食共現網絡</h3>
+            <p class="text-xs text-stone-400 font-sans mt-0.5">藉由文本深度探勘與社交圖譜分析，將紅樓夢前八十回涉及的人物與食品建立同現與傳承網絡。</p>
+          </div>
+          <div class="text-[11px] bg-amber-500/10 text-amber-500 px-3 py-1 rounded-full border border-amber-500/20 font-serif self-start">Flourish Network Embed</div>
+        </div>
+
+        <div class="w-full bg-stone-950 border border-stone-850 rounded-xl overflow-hidden p-3 min-h-[500px]">
+          
+          <div class="flourish-embed flourish-network w-full" data-src="visualisation/29338516" data-width="100%" data-height="800px">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+            <noscript><img src="https://public.flourish.studio/visualisation/29338516/thumbnail" width="100%" alt="network visualization" /></noscript>
+          </div>
+
+        </div>
+
+        <div class="text-xs text-stone-400 leading-relaxed font-sans mt-4 bg-stone-950/40 p-4 rounded-xl border border-stone-850/80">
+          <span class="font-semibold text-amber-500 block mb-1">【 圖表導讀指引 】</span>
+          1. <strong>節點大小</strong>：代表人物、主僕及食物在小說原著中的詞頻累積。賈母、寶玉、鳳姐等詞頻極高，而豆腐皮包子等則與特定丫鬟連結強烈。<br />
+          2. <strong>連線粗細</strong>：代表人物與特定食物在同章節中共同出現時的心意及恩賜頻率權重。<br />
+          3. <strong>網絡群落</strong>：顏色區分出賈府高端精緻宴會食譜（如茄鯗、胭脂米粥）及主僕私密日常溫情點心（如豆腐皮包子）。
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-stone-950 border-t border-stone-900 py-6 text-center text-stone-500 text-xs mt-auto">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-serif text-[13px] tracking-wide text-stone-400">
+        「落了片白茫茫大地真乾淨」 ‧ 賈府由盛轉衰、繁華消散、萬事成空
+      </p>
+      <div class="flex items-center gap-1 text-[11px] text-stone-600">
+        <i data-lucide="help-circle" class="h-3.5 w-3.5"></i>
+        <span>本展內容取材自曹雪芹原著《紅樓夢》前八十回學術特展</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../javascript/main.js"></script>
+</body>
+</html>

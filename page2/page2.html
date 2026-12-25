@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第二展廳：古典色譜 - 紅樓夢大觀園數位特展</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../css/CSS_page2.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: {
+              750: '#33312e',
+              850: '#23211f',
+              905: '#151312',
+            },
+            amber: {
+              250: '#fcd34d',
+              505: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone-950 text-stone-100 min-h-screen flex flex-col font-sans selection:bg-amber-900/40 selection:text-amber-200 overflow-x-hidden">
+
+  <header class="sticky top-0 z-40 w-full bg-stone-900/90 text-stone-100 border-b border-amber-900/40 backdrop-blur-md px-6 py-3 shadow-lg">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3 select-none hover:opacity-90 transition-opacity">
+        <div class="h-10 w-10 rounded-full border-2 border-amber-600 flex items-center justify-center bg-stone-850 shadow-inner">
+          <span class="text-xl font-bold text-amber-500 font-serif tracking-widest pl-0.5">紅</span>
+        </div>
+        <div>
+          <h1 id="brand-title" class="text-xl font-serif font-semibold tracking-wider text-amber-100 flex items-center gap-2">
+            紅樓夢大觀園 <span class="text-xs bg-amber-900/60 border border-amber-700/50 text-amber-400 px-2 py-0.5 rounded-full font-sans">數位展覽</span>
+          </h1>
+          <p class="text-[10px] text-stone-400 font-sans tracking-widest mt-0.5 uppercase">
+            Grand View Garden Digital Curated Exhibition
+          </p>
+        </div>
+      </a>
+
+      <nav class="flex space-x-1 md:space-x-2 bg-stone-950/80 p-1.5 rounded-xl border border-stone-800">
+        <a href="../index.html" id="nav-index" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="home" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">展覽導覽</span>
+        </a>
+
+        <a href="../page1/page1.html" id="nav-page1" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="book-open" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">群芳圖鑑</span>
+        </a>
+
+        <a href="page2.html" id="nav-page2" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 relative bg-amber-900/40 text-amber-400 border border-amber-800/60 shadow-inner">
+          <i data-lucide="palette" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">古典色譜</span>
+        </a>
+
+        <a href="../page3/page3.html" id="nav-page3" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="utensils" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">舌尖紅樓</span>
+        </a>
+
+        <a href="../page4/page4.html" id="nav-page4" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="trending-down" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">盛衰軌跡</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl mx-auto px-4 py-8 relative w-full mb-12">
+    <div class="absolute top-12 left-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-12 right-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+
+    <div class="relative z-20 mb-4 flex justify-start">
+      <a href="#" onclick="history.back(); return false;" class="group inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-stone-900/50 border border-stone-800 hover:bg-amber-950/40 hover:border-amber-700/50 transition-all duration-300 backdrop-blur-md cursor-pointer text-stone-400 hover:text-amber-300 shadow-sm">
+        <i data-lucide="arrow-left" class="h-4 w-4 transition-transform group-hover:-translate-x-1"></i>
+        <span class="text-xs font-serif tracking-widest font-medium">返回上一頁</span>
+      </a>
+    </div>
+    <div class="text-center mb-8">
+      <span class="text-xs font-semibold uppercase tracking-widest text-amber-500 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
+        EXHIBITION HALL 2 ‧ 色譜卷
+      </span>
+      <h2 class="text-3xl md:text-4xl font-serif font-semibold text-stone-100 mt-3 tracking-wider">
+        紅樓古典色譜與性格命運
+      </h2>
+      <p class="text-stone-400 text-sm mt-2 max-w-xl mx-auto font-sans">
+        大觀園中的色彩，是人物性格的暗號，更是家族命運的預言。請點選色彩圖譜，鑑看其美學與隱喻。
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <div class="lg:col-span-5 flex flex-col gap-4">
+        <div class="bg-stone-900/50 p-5 rounded-2xl border border-stone-800 max-h-[650px] overflow-y-auto scrollbar-none relative">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3 pt-2" id="color-list-container">
+          </div>
+        </div>
+      </div>
+
+      <div id="color-detail-card" class="lg:col-span-7 bg-stone-900/40 border border-stone-800 rounded-2xl p-6 md:p-8 backdrop-blur-md flex flex-col justify-between sticky top-24 h-fit transition-all duration-700">
+        <div class="space-y-6">
+          <div class="flex items-start justify-between border-b border-stone-800 pb-4">
+            <div>
+              <div class="flex items-center gap-3">
+                <span id="detail-color-indicator" class="h-4.5 w-4.5 rounded shadow bg-stone-100"></span>
+                <h2 id="detail-color-name" class="text-2xl font-serif text-amber-200 tracking-wider">黛色</h2>
+              </div>
+              
+            </div>
+            <span id="detail-color-hex" class="text-sm font-mono border border-stone-800 px-2.5 py-1 rounded bg-stone-950/60 text-amber-400">#202E25</span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span class="text-xs text-stone-500 font-serif">命運關聯人物:</span>
+            <div id="detail-color-characters" class="flex flex-wrap gap-2">
+            </div>
+          </div>
+
+          <div class="p-4 bg-stone-950/40 border border-stone-850 rounded-xl">
+            <div class="flex items-center gap-1 text-xs text-stone-400 font-serif font-semibold mb-2">
+              <i data-lucide="help-circle" class="h-3.5 w-3.5 text-amber-500"></i>
+              色譜淵源
+            </div>
+            <p id="detail-color-origin" class="text-stone-300 text-sm leading-relaxed font-sans"></p>
+          </div>
+
+          <div>
+            <h4 class="text-sm text-stone-400 font-serif font-bold uppercase tracking-wider mb-2">【 心理學解析及性格暗示 】</h4>
+            <p id="detail-color-hint" class="text-stone-200 text-sm leading-relaxed tracking-wide font-sans bg-amber-950/5 border border-amber-900/10 p-4 rounded-xl"></p>
+          </div>
+
+          <div>
+            <h4 class="text-sm text-stone-400 font-serif font-bold uppercase tracking-wider mb-2">【 經典著作中的服飾與布景表現 】</h4>
+            <p id="detail-color-apparel" class="text-stone-300 text-sm leading-relaxed font-serif italic border-l-2 border-amber-600 pl-3"></p>
+          </div>
+        </div>
+
+        <div class="border-t border-stone-850 mt-8 pt-4">
+          <p class="text-[10px] text-stone-500 font-sans tracking-wide">
+            ※ 紅樓色彩學小常識：大觀園中，「紅與綠」在各章節以不同層次的對立重複出現，綠色往往暗示天然靈性（黛玉），紅色表示世間繁華（寶玉、熙鳳），而黃色調或低彩中性色則暗示儒學規範、克己守禮（寶釵）。
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-stone-950 border-t border-stone-900 py-6 text-center text-stone-500 text-xs mt-auto">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-serif text-[13px] tracking-wide text-stone-400">
+        「落了片白茫茫大地真乾淨」 ‧ 賈府由盛轉衰、繁華消散、萬事成空
+      </p>
+      <div class="flex items-center gap-1 text-[11px] text-stone-600">
+        <i data-lucide="help-circle" class="h-3.5 w-3.5"></i>
+        <span>本展內容取材自曹雪芹原著《紅樓夢》前八十回學術特展</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../javascript/main.js"></script>
+</body>
+</html>

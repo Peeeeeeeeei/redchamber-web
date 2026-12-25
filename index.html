@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>紅樓夢大觀園數位特展 - 首頁大廳</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/CSS_index.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: {
+              750: '#33312e',
+              850: '#23211f',
+              905: '#151312',
+            },
+            amber: {
+              250: '#fcd34d',
+              505: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone-950 text-stone-100 min-h-screen flex flex-col font-sans selection:bg-amber-900/40 selection:text-amber-200 overflow-x-hidden">
+
+  <div id="splash-screen" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-stone-950 p-6 transition-all duration-1000 ease-in-out overflow-hidden">
+
+    <div class="absolute inset-0 z-0 pointer-events-none">
+      <img src="image/index.jpg" alt="大觀園" class="w-full h-full object-cover blur-[2px] scale-105 opacity-100">
+      
+      <div class="absolute inset-0 bg-stone-950/40 mix-blend-multiply"></div>
+    </div>
+
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(28,25,23,0.1)_0%,_rgba(12,10,9,0.9)_100%)] z-0 pointer-events-none"></div>
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 h-80 w-80 rounded-full bg-amber-900/30 filter blur-[100px] pointer-events-none z-0"></div>
+
+    <div class="z-10 max-w-xl mx-auto space-y-6 text-center animate-fade-in relative">
+      <div class="flex justify-center items-center gap-2 mb-4">
+        <span class="h-0.5 w-10 bg-amber-600/30"></span>
+        <i data-lucide="sparkles" class="h-4.5 w-4.5 text-amber-500/80"></i>
+        <span class="h-0.5 w-10 bg-amber-600/30"></span>
+      </div>
+
+      <h1 class="text-6xl md:text-8xl font-serif font-black tracking-[16px] md:tracking-[24px] text-amber-200 pl-6 md:pl-10 drop-shadow-2xl text-shadow-lg">
+        紅樓夢
+      </h1>
+
+      <div class="space-y-1 mt-4">
+        <p class="text-md md:text-lg font-serif font-light text-amber-400/90 tracking-[6px] md:tracking-[10px] uppercase">
+          大觀園數位特展
+        </p>
+        <p class="text-[10px] text-stone-400 tracking-wider font-mono uppercase">
+          Grand View Garden Digital Curated Archive
+        </p>
+      </div>
+
+      <p class="text-stone-300 font-serif font-medium leading-relaxed max-w-md mx-auto text-sm md:text-base pt-4 border-t border-stone-800/80 drop-shadow-md">
+        「滿紙荒唐言，一把辛酸淚。都云作者痴，誰解其中味？」
+      </p>
+
+      <div class="pt-8">
+        <button id="enter-btn" class="group relative inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full border border-amber-500/50 text-sm md:text-base font-serif font-semibold tracking-widest text-amber-100 bg-stone-900/60 backdrop-blur-md hover:bg-amber-600/20 shadow-xl shadow-amber-950/40 active:scale-95 transition-all duration-300 cursor-pointer">
+          步入大觀園
+          <i data-lucide="chevron-right" class="h-4.5 w-4.5 text-amber-400 group-hover:translate-x-1 transition-transform"></i>
+          <span class="absolute -inset-1 rounded-full border border-amber-400/20 group-hover:scale-105 transition-transform animate-pulse"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 left-6 right-6 text-center select-none z-10 pointer-events-none">
+      <p class="text-[10px] text-stone-500 font-sans tracking-widest uppercase drop-shadow-md">
+        紅樓紅塵夢 ‧ 賈府數位掌上型虛擬特展
+      </p>
+    </div>
+  </div>
+
+
+  <div id="exhibition-hall" class="hidden flex-1 flex flex-col justify-between opacity-0 transition-opacity duration-1000">
+    
+    <header class="sticky top-0 z-40 w-full bg-stone-900/90 text-stone-100 border-b border-amber-900/40 backdrop-blur-md px-6 py-3 shadow-lg">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-3 select-none hover:opacity-90 transition-opacity">
+          <div class="h-10 w-10 rounded-full border-2 border-amber-600 flex items-center justify-center bg-stone-850 shadow-inner">
+            <span class="text-xl font-bold text-amber-500 font-serif tracking-widest pl-0.5">紅</span>
+          </div>
+          <div>
+            <h1 id="brand-title" class="text-xl font-serif font-semibold tracking-wider text-amber-100 flex items-center gap-2">
+              紅樓夢大觀園 <span class="text-xs bg-amber-900/60 border border-amber-700/50 text-amber-400 px-2 py-0.5 rounded-full font-sans">數位展覽</span>
+            </h1>
+            <p class="text-[10px] text-stone-400 font-sans tracking-widest mt-0.5 uppercase">
+              Grand View Garden Digital Curated Exhibition
+            </p>
+          </div>
+        </a>
+
+        <nav class="flex space-x-1 md:space-x-2 bg-stone-950/80 p-1.5 rounded-xl border border-stone-800">
+          <a href="index.html" id="nav-index" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 relative bg-amber-900/40 text-amber-400 border border-amber-800/60 shadow-inner">
+            <i data-lucide="home" class="h-4 w-4"></i>
+            <span class="text-xs font-serif font-medium sm:block hidden">展覽導覽</span>
+          </a>
+          <a href="page1/page1.html" id="nav-page1" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+            <i data-lucide="book-open" class="h-4 w-4"></i>
+            <span class="text-xs font-serif font-medium sm:block hidden">群芳圖鑑</span>
+          </a>
+          <a href="page2/page2.html" id="nav-page2" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+            <i data-lucide="palette" class="h-4 w-4"></i>
+            <span class="text-xs font-serif font-medium sm:block hidden">古典色譜</span>
+          </a>
+          <a href="page3/page3.html" id="nav-page3" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+            <i data-lucide="utensils" class="h-4 w-4"></i>
+            <span class="text-xs font-serif font-medium sm:block hidden">舌尖紅樓</span>
+          </a>
+          <a href="page4/page4.html" id="nav-page4" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+            <i data-lucide="trending-down" class="h-4 w-4"></i>
+            <span class="text-xs font-serif font-medium sm:block hidden">盛衰軌跡</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 relative bg-stone-950 pb-16">
+      <div class="absolute top-12 left-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+      <div class="absolute bottom-12 right-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+
+      <section class="max-w-7xl mx-auto px-6 py-12 text-center">
+        <span class="text-xs font-semibold uppercase tracking-widest text-amber-500 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
+          數位策展 ‧ 家珍典藏
+        </span>
+        <h2 class="text-4xl md:text-5xl font-serif font-black text-stone-100 mt-4 tracking-wider leading-tight">
+          重返紅樓，榮寧風華
+        </h2>
+        <p class="text-stone-300 text-sm md:text-base mt-3 max-w-2xl mx-auto font-sans leading-relaxed">
+          歡迎您蒞臨「紅樓夢大觀園」一體化數位博古觀瞻展。本展整合古籍考據、傳統色譜美學、宴飲食物同現研究與大族盛衰計量分析，特別規劃「四個經典主題展廳」，為您重構曹雪芹先生筆下這座美麗縹緲的青春大觀園。
+        </p>
+      </section>
+
+      <section class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Room 1 -->
+        <div class="border border-stone-850 hover:border-amber-600/40 rounded-2xl p-6 transition-all duration-500 shadow-lg relative overflow-hidden group flex flex-col justify-between min-h-[280px]">
+
+          <img src="image/people.jpg" alt="第一展廳背景" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700 z-0">
+
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950/95 via-stone-950/60 to-stone-950/20 z-0 pointer-events-none"></div>
+
+          <div class="absolute top-0 right-0 h-40 w-40 rounded-full bg-amber-500/10 blur-3xl opacity-20 group-hover:scale-125 transition-transform z-0"></div>
+          
+
+          <div class="relative z-10">
+            <div class="flex items-center gap-3 border-b border-stone-800/60 pb-3 mb-4">
+              <div class="h-10 w-10 rounded-xl bg-amber-950/60 border border-amber-800/50 flex items-center justify-center text-amber-400 backdrop-blur-sm shadow-md">
+                <i data-lucide="book-open" class="h-5 w-5"></i>
+              </div>
+              <div>
+                <span class="text-[10px] text-amber-500 font-mono block uppercase drop-shadow-md">Room 1</span>
+                <h3 class="text-xl font-serif font-bold text-stone-100 drop-shadow-md">第一展廳：群芳圖鑑</h3>
+              </div>
+            </div>
+            <p class="text-stone-300 group-hover:text-stone-100 transition-colors text-xs md:text-sm font-sans leading-relaxed drop-shadow-md">
+              全面探索大觀園經典角色的魂魄本源與心靈居所。收錄林黛玉（瀟湘館、花鋤）、薛寶釵（蘅蕪苑、冷香丸）、賈寶玉（怡紅院、通靈玉）等人的精選對聯、判詞與命運宿品。
+            </p>
+          </div>
+          <div class="relative z-10 pt-6">
+            <a href="page1/page1.html" class="inline-flex items-center gap-1.5 text-xs font-serif font-semibold text-amber-400 bg-stone-950/80 hover:bg-amber-900/60 border border-amber-900/60 px-4 py-2 rounded-lg transition-transform group-hover:translate-x-1 shadow-md backdrop-blur-md">
+              步入展廳 <i data-lucide="chevron-right" class="h-3.5 w-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="border border-stone-850 hover:border-amber-600/40 rounded-2xl p-6 transition-all duration-500 shadow-lg relative overflow-hidden group flex flex-col justify-between min-h-[280px]">
+
+          <img src="image/color.jpg" alt="第二展廳背景" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700 z-0">
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950/95 via-stone-950/60 to-stone-950/20 z-0 pointer-events-none"></div>
+          <div class="absolute top-0 right-0 h-40 w-40 rounded-full bg-teal-500/10 blur-3xl opacity-20 group-hover:scale-125 transition-transform z-0"></div>
+          
+          <div class="relative z-10">
+            <div class="flex items-center gap-3 border-b border-stone-800/60 pb-3 mb-4">
+              <div class="h-10 w-10 rounded-xl bg-teal-950/60 border border-teal-800/50 flex items-center justify-center text-teal-400 backdrop-blur-sm shadow-md">
+                <i data-lucide="palette" class="h-5 w-5"></i>
+              </div>
+              <div>
+                <span class="text-[10px] text-teal-500 font-mono block uppercase drop-shadow-md">Room 2</span>
+                <h3 class="text-xl font-serif font-bold text-stone-100 drop-shadow-md">第二展廳：古典色譜</h3>
+              </div>
+            </div>
+            <p class="text-stone-300 group-hover:text-stone-100 transition-colors text-xs md:text-sm font-sans leading-relaxed drop-shadow-md">
+              探尋紅樓夢古典色譜之心理暗示與命運軌跡。從瀟湘館鳳尾森森的「黛色」、薛寶釵樸素端莊的「蜜合色」、王熙鳳與怡紅海棠的「胭脂紅」，藉由虛擬長褂配色，鑑看極致色彩學。
+            </p>
+          </div>
+          <div class="relative z-10 pt-6">
+            <a href="page2/page2.html" class="inline-flex items-center gap-1.5 text-xs font-serif font-semibold text-teal-400 bg-stone-950/80 hover:bg-teal-900/60 border border-teal-900/60 px-4 py-2 rounded-lg transition-transform group-hover:translate-x-1 shadow-md backdrop-blur-md">
+              步入展廳 <i data-lucide="chevron-right" class="h-3.5 w-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="border border-stone-850 hover:border-amber-600/40 rounded-2xl p-6 transition-all duration-500 shadow-lg relative overflow-hidden group flex flex-col justify-between min-h-[280px]">
+
+          <img src="image/food.jpg" alt="第三展廳背景" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700 z-0">
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950/95 via-stone-950/60 to-stone-950/20 z-0 pointer-events-none"></div>
+          <div class="absolute top-0 right-0 h-40 w-40 rounded-full bg-orange-500/10 blur-3xl opacity-20 group-hover:scale-125 transition-transform z-0"></div>
+          
+          <div class="relative z-10">
+            <div class="flex items-center gap-3 border-b border-stone-800/60 pb-3 mb-4">
+              <div class="h-10 w-10 rounded-xl bg-orange-950/60 border border-orange-800/50 flex items-center justify-center text-orange-400 backdrop-blur-sm shadow-md">
+                <i data-lucide="utensils" class="h-5 w-5"></i>
+              </div>
+              <div>
+                <span class="text-[10px] text-orange-500 font-mono block uppercase drop-shadow-md">Room 3</span>
+                <h3 class="text-xl font-serif font-bold text-stone-100 drop-shadow-md">第三展廳：舌尖紅樓</h3>
+              </div>
+            </div>
+            <p class="text-stone-300 group-hover:text-stone-100 transition-colors text-xs md:text-sm font-sans leading-relaxed drop-shadow-md">
+              紅樓私房宴會與大廚房之頂級日常雅宴。品味精緻茄鯗工藝、棗泥山藥養生糕點、醒酒酸筍雞皮湯。同時探勘由 Flourish 量化支持之「大觀園主僕階級與飲食傳承共現網絡圖」。
+            </p>
+          </div>
+          <div class="relative z-10 pt-6">
+            <a href="page3/page3.html" class="inline-flex items-center gap-1.5 text-xs font-serif font-semibold text-orange-400 bg-stone-950/80 hover:bg-orange-900/60 border border-orange-900/60 px-4 py-2 rounded-lg transition-transform group-hover:translate-x-1 shadow-md backdrop-blur-md">
+              步入展廳 <i data-lucide="chevron-right" class="h-3.5 w-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Room 4 -->
+        <div class="border border-stone-850 hover:border-amber-600/40 rounded-2xl p-6 transition-all duration-500 shadow-lg relative overflow-hidden group flex flex-col justify-between min-h-[280px]">
+
+          <img src="image/end.jpg" alt="第四展廳背景" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700 z-0">
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950/95 via-stone-950/60 to-stone-950/20 z-0 pointer-events-none"></div>
+          <div class="absolute top-0 right-0 h-40 w-40 rounded-full bg-rose-500/10 blur-3xl opacity-20 group-hover:scale-125 transition-transform z-0"></div>
+          
+          <div class="relative z-10">
+            <div class="flex items-center gap-3 border-b border-stone-800/60 pb-3 mb-4">
+              <div class="h-10 w-10 rounded-xl bg-rose-950/60 border border-rose-800/50 flex items-center justify-center text-rose-400 backdrop-blur-sm shadow-md">
+                <i data-lucide="trending-down" class="h-5 w-5"></i>
+              </div>
+              <div>
+                <span class="text-[10px] text-rose-500 font-mono block uppercase drop-shadow-md">Room 4</span>
+                <h3 class="text-xl font-serif font-bold text-stone-100 drop-shadow-md">第四展廳：盛衰軌跡</h3>
+              </div>
+            </div>
+            <p class="text-stone-300 group-hover:text-stone-100 transition-colors text-xs md:text-sm font-sans leading-relaxed drop-shadow-md">
+              探尋賈府百年興衰走勢之計量統計與歷史情境。點選極致富貴省親、詩會盛景、抄家動亂與回歸淨土。深度鑑覽由 Flourish 量化繪製之「量化數據下紅樓夢家族盛衰軌跡圖表」。
+            </p>
+          </div>
+          <div class="relative z-10 pt-6">
+            <a href="page4/page4.html" class="inline-flex items-center gap-1.5 text-xs font-serif font-semibold text-rose-400 bg-stone-950/80 hover:bg-rose-900/60 border border-rose-900/60 px-4 py-2 rounded-lg transition-transform group-hover:translate-x-1 shadow-md backdrop-blur-md">
+              步入展廳 <i data-lucide="chevron-right" class="h-3.5 w-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <footer class="bg-stone-950 border-t border-stone-900 py-6 text-center text-stone-500 text-xs mt-12">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-serif text-[13px] tracking-wide text-stone-400">
+          「落了片白茫茫大地真乾淨」 ‧ 賈府由盛轉衰、繁華消散、萬事成空
+        </p>
+        <div class="flex items-center gap-1 text-[11px] text-stone-600">
+          <i data-lucide="help-circle" class="h-3.5 w-3.5"></i>
+          <span>本展內容取材自曹雪芹原著《紅樓夢》前八十回學術特展</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="javascript/main.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+      }
+
+      const splashScreen = document.getElementById('splash-screen');
+      const exhibitionHall = document.getElementById('exhibition-hall');
+      const enterBtn = document.getElementById('enter-btn');
+
+
+      if (!sessionStorage.getItem('hasSeenSplash')) {
+
+        exhibitionHall.classList.add('hidden');
+        
+        enterBtn.addEventListener('click', () => {
+
+          splashScreen.classList.add('opacity-0', 'scale-95');
+          
+          setTimeout(() => {
+            splashScreen.classList.add('hidden');
+            exhibitionHall.classList.remove('hidden');
+            
+            setTimeout(() => {
+              exhibitionHall.classList.remove('opacity-0');
+              exhibitionHall.classList.add('opacity-100');
+            }, 50);
+
+
+            sessionStorage.setItem('hasSeenSplash', 'true');
+          }, 800);
+        });
+      } else {
+
+        splashScreen.classList.add('hidden');
+        exhibitionHall.classList.remove('hidden', 'opacity-0');
+        exhibitionHall.classList.add('opacity-100');
+      }
+    });
+  </script>
+</body>
+</html>

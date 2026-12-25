@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第一展廳：群芳圖鑑 - 紅樓夢大觀園數位特展</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../css/CSS_page1.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: {
+              750: '#33312e',
+              850: '#23211f',
+              905: '#151312',
+            },
+            amber: {
+              250: '#fcd34d',
+              505: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone-950 text-stone-100 min-h-screen flex flex-col font-sans selection:bg-amber-900/40 selection:text-amber-200 overflow-x-hidden">
+
+  <header class="sticky top-0 z-40 w-full bg-stone-900/90 text-stone-100 border-b border-amber-900/40 backdrop-blur-md px-6 py-3 shadow-lg">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3 select-none hover:opacity-90 transition-opacity">
+        <div class="h-10 w-10 rounded-full border-2 border-amber-600 flex items-center justify-center bg-stone-850 shadow-inner">
+          <span class="text-xl font-bold text-amber-500 font-serif tracking-widest pl-0.5">紅</span>
+        </div>
+        <div>
+          <h1 id="brand-title" class="text-xl font-serif font-semibold tracking-wider text-amber-100 flex items-center gap-2">
+            紅樓夢大觀園 <span class="text-xs bg-amber-900/60 border border-amber-700/50 text-amber-400 px-2 py-0.5 rounded-full font-sans">數位展覽</span>
+          </h1>
+          <p class="text-[10px] text-stone-400 font-sans tracking-widest mt-0.5 uppercase">
+            Grand View Garden Digital Curated Exhibition
+          </p>
+        </div>
+      </a>
+
+      <nav class="flex space-x-1 md:space-x-2 bg-stone-950/80 p-1.5 rounded-xl border border-stone-800">
+        <a href="../index.html" id="nav-index" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="home" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">展覽導覽</span>
+        </a>
+
+        <a href="../page1/page1.html" id="nav-page1" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 relative bg-amber-900/40 text-amber-400 border border-amber-800/60 shadow-inner">
+          <i data-lucide="book-open" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">群芳圖鑑</span>
+        </a>
+
+        <a href="../page2/page2.html" id="nav-page2" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="palette" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">古典色譜</span>
+        </a>
+
+        <a href="../page3/page3.html" id="nav-page3" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="utensils" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">舌尖紅樓</span>
+        </a>
+
+        <a href="../page4/page4.html" id="nav-page4" class="tab-btn group flex items-center gap-2 px-3 py-1.5 rounded-lg transition-all duration-300 text-stone-400 hover:text-stone-200 hover:bg-stone-900/50 border border-transparent">
+          <i data-lucide="trending-down" class="h-4 w-4"></i>
+          <span class="text-xs font-serif font-medium sm:block hidden">盛衰軌跡</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-7xl mx-auto px-4 py-8 relative w-full mb-12">
+    <div class="absolute top-12 left-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-12 right-10 h-72 w-72 rounded-full bg-amber-500/5 blur-[120px] pointer-events-none"></div>
+
+    <div class="text-center mb-8">
+      <span class="text-xs font-semibold uppercase tracking-widest text-amber-500 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
+        EXHIBITION HALL 1 ‧ 人物卷
+      </span>
+      <h2 class="text-3xl md:text-4xl font-serif font-semibold text-stone-100 mt-3 tracking-wider">
+        大觀園群芳圖鑑
+      </h2>
+      <p class="text-stone-300 text-sm mt-2 max-w-xl mx-auto font-sans leading-relaxed">
+        探索《紅樓夢》大觀園核心人物的人生判詞、居所景致，以及能夠凸顯其命運、靈性底蘊、處事風骨的專屬物品。點選左側人物以看詳情。
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <div id="character-list" class="lg:col-span-4 flex flex-row lg:flex-col gap-3 overflow-x-auto lg:overflow-x-visible pb-4 lg:pb-0 scrollbar-none w-full">
+
+      </div>
+
+      <div id="character-showroom" class="lg:col-span-8 bg-stone-900/40 border border-stone-800 rounded-2xl p-6 md:p-8 backdrop-blur-md shadow-xl relative overflow-hidden min-h-[500px]">
+
+        <div id="char-glow" class="absolute top-0 right-0 h-64 w-64 rounded-full filter blur-3xl opacity-10 pointer-events-none transition-all duration-700"></div>
+
+        <div class="flex flex-col h-full justify-between">
+
+          <div class="border-b border-stone-800/80 pb-6 mb-6">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+              <div>
+                <h2 id="char-name" class="text-3xl font-serif text-amber-200 tracking-wider">林黛玉</h2>
+                <p id="char-title" class="text-xs font-sans text-amber-505 tracking-widest mt-1 uppercase font-semibold">絳珠仙子 ‧ 詠絮之才</p>
+              </div>
+              <div class="flex items-center gap-1.5 text-stone-400 font-sans text-xs bg-stone-950/60 px-3 py-1.5 rounded-lg border border-stone-850">
+                <i data-lucide="compass" class="h-3.5 w-3.5 text-amber-500"></i>
+                <span id="char-residence-badge">居所：瀟湘館</span>
+              </div>
+            </div>
+
+
+            <div class="mt-5 p-4 rounded-xl bg-amber-950/5 border border-amber-900/10 text-center">
+              <span class="text-[10px] text-amber-600/60 uppercase tracking-widest block mb-1.5 font-semibold">太虛幻境命運判詞</span>
+              <div id="char-poem" class="space-y-1">
+
+              </div>
+            </div>
+          </div>
+
+
+          <div class="flex border-b border-stone-850 mb-6 font-serif">
+            <button onclick="switchCharSubTab('profile')" id="btn-sub-profile" class="subtab-btn flex items-center gap-2 px-5 py-3 border-b-2 text-sm transition-all cursor-pointer border-amber-500 text-amber-400 bg-stone-850/20">
+              <i data-lucide="feather" class="h-4 w-4"></i>
+              人物生平
+            </button>
+            <button onclick="switchCharSubTab('residence')" id="btn-sub-residence" class="subtab-btn flex items-center gap-2 px-5 py-3 border-b-2 text-sm transition-all cursor-pointer border-transparent text-stone-400 hover:text-stone-200">
+              <i data-lucide="home" class="h-4 w-4"></i>
+              居所景致
+            </button>
+            <button onclick="switchCharSubTab('items')" id="btn-sub-items" class="subtab-btn flex items-center gap-2 px-5 py-3 border-b-2 text-sm transition-all cursor-pointer border-transparent text-stone-400 hover:text-stone-200">
+              <i data-lucide="sparkles" class="h-4 w-4"></i>
+              特色品物
+            </button>
+          </div>
+
+
+          <div class="min-h-[220px]" id="char-subtab-container">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-stone-950 border-t border-stone-900 py-6 text-center text-stone-500 text-xs mt-auto">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-serif text-[13px] tracking-wide text-stone-400">
+        「落了片白茫茫大地真乾淨」 ‧ 賈府由盛轉衰、繁華消散、萬事成空
+      </p>
+      <div class="flex items-center gap-1 text-[11px] text-stone-600">
+        <i data-lucide="help-circle" class="h-3.5 w-3.5"></i>
+        <span>本展內容取材自曹雪芹原著《紅樓夢》前八十回學術特展</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../javascript/main.js"></script>
+</body>
+</html>
